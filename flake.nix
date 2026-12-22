@@ -22,6 +22,7 @@
       RStudio-with-my-packages = pkgs.rstudioWrapper.override {
         packages = with pkgs.rPackages; [
           ggplot2
+          DiceKriging
           dplyr
           fda
           lhs
